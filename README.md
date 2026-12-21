@@ -7,8 +7,8 @@ the tags you are weakest at, with optional LLM coaching notes on top.
 
 ## Screenshots
 
-Add a screenshot of the sheet and one of the coaching notes after your
-first run.
+![Overview](screenshots/overview.png)
+![Coaching notes](screenshots/coaching.png)
 
 ## How it works
 
