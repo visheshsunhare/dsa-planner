@@ -18,7 +18,14 @@ def generate_plan(prompt, api_key, model=DEFAULT_MODEL, retries=3):
     if not api_key:
         raise GeminiError("No Gemini API key provided.")
     url = f"{API_BASE}/{model}:generateContent"
-    body = {"contents": [{"parts": [{"text": prompt}]}]}
+    # Current Flash models think before answering by default, which adds
+    # tens of seconds. Coaching notes narrate a fixed sheet and never need
+    # reasoning, so the request turns thinking off (works on both the 2.5
+    # and 3 generations).
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"thinkingConfig": {"thinkingBudget": 0}},
+    }
     last_error = None
     for attempt in range(retries):
         try:
