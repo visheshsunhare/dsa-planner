@@ -33,6 +33,10 @@ without a key.
    gemini_api_key = "your-key"
    ```
 
+The model used for coaching notes is set in `gemini.py`
+(`DEFAULT_MODEL`). If Google renames its models, point it at a current
+one.
+
 ## Stack
 
 Python 3.10+, Streamlit, requests. Data: public Codeforces API. Coaching
