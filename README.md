@@ -3,7 +3,7 @@
 Turns a Codeforces handle into a graded, day-by-day practice sheet for
 the tags you are weakest at, with optional LLM coaching notes on top.
 
-**Live demo:** add the Streamlit Community Cloud URL here after deploying.
+**Live demo:** https://dsa-planner-5ztsqpuwjlt5djfmtyacyu.streamlit.app/
 
 ## Screenshots
 
